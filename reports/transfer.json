@@ -1,0 +1,92 @@
+{
+ "test_images": 1109,
+ "class_mix": [
+  454,
+  419,
+  236
+ ],
+ "runs": [
+  {
+   "accuracy": 0.4688908926961226,
+   "balanced_accuracy": 0.4271459948235227,
+   "worst_class_recall": 0.18220338983050846,
+   "confusion": [
+    [
+     213,
+     224,
+     17
+    ],
+    [
+     128,
+     264,
+     27
+    ],
+    [
+     71,
+     122,
+     43
+    ]
+   ]
+  },
+  {
+   "accuracy": 0.44274120829576197,
+   "balanced_accuracy": 0.40735434170749385,
+   "worst_class_recall": 0.21610169491525424,
+   "confusion": [
+    [
+     240,
+     201,
+     13
+    ],
+    [
+     174,
+     200,
+     45
+    ],
+    [
+     93,
+     92,
+     51
+    ]
+   ]
+  },
+  {
+   "accuracy": 0.44454463480613166,
+   "balanced_accuracy": 0.41508206622619154,
+   "worst_class_recall": 0.22033898305084745,
+   "confusion": [
+    [
+     150,
+     282,
+     22
+    ],
+    [
+     87,
+     291,
+     41
+    ],
+    [
+     63,
+     121,
+     52
+    ]
+   ]
+  }
+ ],
+ "mean": {
+  "accuracy": 0.4520589119326721,
+  "balanced_accuracy": 0.41652746758573606,
+  "worst_class_recall": 0.20621468926553674,
+  "spread": {
+   "accuracy": 0.011924757694546042,
+   "balanced_accuracy": 0.00814429338387453,
+   "worst_class_recall": 0.017066449115246577
+  }
+ },
+ "_meta": {
+  "study": "transfer",
+  "dataset": "grade",
+  "quick": false,
+  "seconds": 20571.3
+ }
+}

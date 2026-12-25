@@ -1,0 +1,19 @@
+{
+ "settled": {
+  "touching_pairs": 4.533333333333333,
+  "interpenetrating_pairs": 0.0,
+  "nearest_neighbour_mm": 71.80432549924991
+ },
+ "scattered": {
+  "touching_pairs": 4.7,
+  "interpenetrating_pairs": 4.133333333333334,
+  "nearest_neighbour_mm": 48.6104687818728
+ },
+ "note": "A uniform scatter puts fruit inside each other, which a belt cannot do. The simulation keeps the contacts and removes the impossibility.",
+ "_meta": {
+  "study": "layout",
+  "dataset": "grade",
+  "quick": false,
+  "seconds": 1.5
+ }
+}

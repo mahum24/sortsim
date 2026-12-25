@@ -1,0 +1,31 @@
+{
+ "rendered_fruit": 4000,
+ "class_mix": [
+  1446,
+  1996,
+  558
+ ],
+ "borderline_share": 0.37125,
+ "coverage_by_grade": [
+  0.003742190056783037,
+  0.022152608759709227,
+  0.04464865310169391
+ ],
+ "axis_ratio_by_grade": [
+  1.0448495067140475,
+  1.1297321386474304,
+  1.2760335285333553
+ ],
+ "thresholds": {
+  "first_grade_coverage": 0.02,
+  "second_grade_coverage": 0.09,
+  "first_grade_axis_ratio": 1.1,
+  "second_grade_axis_ratio": 1.26
+ },
+ "_meta": {
+  "study": "specification",
+  "dataset": "grade",
+  "quick": false,
+  "seconds": 321.7
+ }
+}

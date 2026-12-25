@@ -1,0 +1,52 @@
+{
+ "the commonest rendered grade": {
+  "accuracy": 0.37781785392245265,
+  "balanced_accuracy": 0.3333333333333333,
+  "worst_class_recall": 0.0,
+  "confusion": [
+   [
+    0,
+    454,
+    0
+   ],
+   [
+    0,
+    419,
+    0
+   ],
+   [
+    0,
+    236,
+    0
+   ]
+  ]
+ },
+ "hand-built features": {
+  "accuracy": 0.38683498647430115,
+  "balanced_accuracy": 0.33975909772740737,
+  "worst_class_recall": 0.00423728813559322,
+  "confusion": [
+   [
+    35,
+    417,
+    2
+   ],
+   [
+    25,
+    393,
+    1
+   ],
+   [
+    37,
+    198,
+    1
+   ]
+  ]
+ },
+ "_meta": {
+  "study": "baselines",
+  "dataset": "grade",
+  "quick": false,
+  "seconds": 834.0
+ }
+}

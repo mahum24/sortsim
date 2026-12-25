@@ -1,0 +1,108 @@
+{
+ "everything_on": {
+  "accuracy": 0.4242560865644725,
+  "balanced_accuracy": 0.37004142441096377,
+  "worst_class_recall": 0.0,
+  "spread": {
+   "accuracy": 0.01127141568981066,
+   "balanced_accuracy": 0.008809696536400596,
+   "worst_class_recall": 0.0
+  }
+ },
+ "axes": {
+  "lighting": {
+   "accuracy": 0.41929666366095586,
+   "balanced_accuracy": 0.35680366160952415,
+   "worst_class_recall": 0.0,
+   "spread": {
+    "accuracy": 0.02434625788999098,
+    "balanced_accuracy": 0.024791563718944837,
+    "worst_class_recall": 0.0
+   },
+   "cost_of_removing": 0.013237762801439623
+  },
+  "optics": {
+   "accuracy": 0.3859332732191163,
+   "balanced_accuracy": 0.37366753052167917,
+   "worst_class_recall": 0.1396998432016725,
+   "spread": {
+    "accuracy": 0.05229936880072136,
+    "balanced_accuracy": 0.00543081345822316,
+    "worst_class_recall": 0.13122526693048606
+   },
+   "cost_of_removing": -0.003626106110715399
+  },
+  "colour": {
+   "accuracy": 0.41478809738503153,
+   "balanced_accuracy": 0.3643844675150302,
+   "worst_class_recall": 0.06991525423728814,
+   "spread": {
+    "accuracy": 0.036970243462578906,
+    "balanced_accuracy": 0.029882764782728582,
+    "worst_class_recall": 0.006355932203389834
+   },
+   "cost_of_removing": 0.005656956895933596
+  },
+  "sensor": {
+   "accuracy": 0.4084761045987376,
+   "balanced_accuracy": 0.35403414885452045,
+   "worst_class_recall": 0.0,
+   "spread": {
+    "accuracy": 0.009918845807033366,
+    "balanced_accuracy": 0.006328437402528253,
+    "worst_class_recall": 0.0
+   },
+   "cost_of_removing": 0.016007275556443323
+  },
+  "blur": {
+   "accuracy": 0.36564472497745715,
+   "balanced_accuracy": 0.32496901841585873,
+   "worst_class_recall": 0.0,
+   "spread": {
+    "accuracy": 0.009467989179440944,
+    "balanced_accuracy": 0.005793688399543306,
+    "worst_class_recall": 0.0
+   },
+   "cost_of_removing": 0.045072405995105036
+  },
+  "belt": {
+   "accuracy": 0.3372407574391344,
+   "balanced_accuracy": 0.31403815330928697,
+   "worst_class_recall": 0.008642574479205556,
+   "spread": {
+    "accuracy": 0.03606853020739406,
+    "balanced_accuracy": 0.015876588008518683,
+    "worst_class_recall": 0.00016799820801911489
+   },
+   "cost_of_removing": 0.0560032711016768
+  },
+  "shape": {
+   "accuracy": 0.3791704238052299,
+   "balanced_accuracy": 0.33103080896757897,
+   "worst_class_recall": 0.0,
+   "spread": {
+    "accuracy": 0.024797114517583402,
+    "balanced_accuracy": 0.022552122212526143,
+    "worst_class_recall": 0.0
+   },
+   "cost_of_removing": 0.0390106154433848
+  }
+ },
+ "nothing_on": {
+  "accuracy": 0.26916140667267807,
+  "balanced_accuracy": 0.3280724634349591,
+  "worst_class_recall": 0.00954653937947494,
+  "spread": {
+   "accuracy": 0.055455365193868345,
+   "balanced_accuracy": 0.00998258033961505,
+   "worst_class_recall": 0.00954653937947494
+  }
+ },
+ "randomisation_is_worth_it": true,
+ "_meta": {
+  "study": "ablation",
+  "dataset": "grade",
+  "quick": true,
+  "seconds": 11621.5
+ }
+}

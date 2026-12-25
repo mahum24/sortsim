@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "real_images": 25,
+   "accuracy": 0.4558160504959423,
+   "balanced_accuracy": 0.4172501682655083,
+   "worst_class_recall": 0.19915254237288135,
+   "spread": {
+    "accuracy": 0.01307484220018032,
+    "balanced_accuracy": 0.009895826558014437,
+    "worst_class_recall": 0.01694915254237289
+   }
+  },
+  {
+   "real_images": 50,
+   "accuracy": 0.45536519386834984,
+   "balanced_accuracy": 0.41765148246798445,
+   "worst_class_recall": 0.20127118644067798,
+   "spread": {
+    "accuracy": 0.011722272317403054,
+    "balanced_accuracy": 0.008704298562263207,
+    "worst_class_recall": 0.014830508474576273
+   }
+  },
+  {
+   "real_images": 100,
+   "accuracy": 0.47294860234445446,
+   "balanced_accuracy": 0.48039433588391234,
+   "worst_class_recall": 0.33590308370044053,
+   "spread": {
+    "accuracy": 0.008566275924256073,
+    "balanced_accuracy": 0.009430048444903583,
+    "worst_class_recall": 0.05616740088105726
+   }
+  },
+  {
+   "real_images": 200,
+   "accuracy": 0.5216411181244365,
+   "balanced_accuracy": 0.530314046313392,
+   "worst_class_recall": 0.3341288782816229,
+   "spread": {
+    "accuracy": 0.021190261496844,
+    "balanced_accuracy": 0.015883292789825254,
+    "worst_class_recall": 0.10501193317422435
+   }
+  },
+  {
+   "real_images": 400,
+   "accuracy": 0.5834084761045988,
+   "balanced_accuracy": 0.6025702493275765,
+   "worst_class_recall": 0.23866348448687352,
+   "spread": {
+    "accuracy": 0.00811541929666365,
+    "balanced_accuracy": 0.009937673897375987,
+    "worst_class_recall": 0.002386634844868743
+   }
+  },
+  {
+   "real_images": 800,
+   "accuracy": 0.6645626690712354,
+   "balanced_accuracy": 0.6861443682123927,
+   "worst_class_recall": 0.35202863961813846,
+   "spread": {
+    "accuracy": 0.0009017132551848994,
+    "balanced_accuracy": 0.002348418333922242,
+    "worst_class_recall": 0.0011933174224343646
+   }
+  }
+ ],
+ "_meta": {
+  "study": "fine_tuned",
+  "dataset": "grade",
+  "quick": false,
+  "seconds": 11569.8
+ }
+}

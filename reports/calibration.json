@@ -1,0 +1,58 @@
+{
+ "rows": [
+  {
+   "corner_noise_px": 0.0,
+   "reprojection_rms_px": 1.2786009205604463e-14,
+   "focal_length_px": 5.684341886080802e-14,
+   "focal_length_share": 1.8698493046318425e-16,
+   "principal_point_px": 1.56964020692204e-13,
+   "k1": 2.6645352591003757e-15,
+   "k2": 2.0664026045835726e-14
+  },
+  {
+   "corner_noise_px": 0.1,
+   "reprojection_rms_px": 0.1329008113148257,
+   "focal_length_px": 0.9782648267183163,
+   "focal_length_share": 0.003217976403678672,
+   "principal_point_px": 2.4877493193977234,
+   "k1": 0.002270403403361654,
+   "k2": 0.004880406283680333
+  },
+  {
+   "corner_noise_px": 0.25,
+   "reprojection_rms_px": 0.33229073193452463,
+   "focal_length_px": 2.317924195457067,
+   "focal_length_share": 0.007624750642950879,
+   "principal_point_px": 5.741800528179838,
+   "k1": 0.003433582784456754,
+   "k2": 0.02596107064178329
+  },
+  {
+   "corner_noise_px": 0.5,
+   "reprojection_rms_px": 0.6646857351400597,
+   "focal_length_px": 4.30191077538683,
+   "focal_length_share": 0.014151022287456677,
+   "principal_point_px": 10.151479758709108,
+   "k1": 0.001659369727328719,
+   "k2": 0.07975879705696878
+  },
+  {
+   "corner_noise_px": 1.0,
+   "reprojection_rms_px": 1.3296350235234342,
+   "focal_length_px": 7.6599353664225305,
+   "focal_length_share": 0.02519715581060043,
+   "principal_point_px": 16.876515159639663,
+   "k1": 0.007020902578131802,
+   "k2": 0.1871967539935944
+  }
+ ],
+ "lens_stretch_at_the_corner": 0.9855499609052221,
+ "views": 14,
+ "corners_per_view": 48,
+ "_meta": {
+  "study": "calibration",
+  "dataset": "grade",
+  "quick": false,
+  "seconds": 11.2
+ }
+}

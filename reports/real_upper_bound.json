@@ -1,0 +1,86 @@
+{
+ "runs": [
+  {
+   "accuracy": 0.8169522091974752,
+   "balanced_accuracy": 0.83132561144487,
+   "worst_class_recall": 0.711217183770883,
+   "confusion": [
+    [
+     390,
+     62,
+     2
+    ],
+    [
+     88,
+     298,
+     33
+    ],
+    [
+     4,
+     14,
+     218
+    ]
+   ]
+  },
+  {
+   "accuracy": 0.8079350766456267,
+   "balanced_accuracy": 0.823243921993233,
+   "worst_class_recall": 0.7088305489260143,
+   "confusion": [
+    [
+     382,
+     68,
+     4
+    ],
+    [
+     91,
+     297,
+     31
+    ],
+    [
+     4,
+     15,
+     217
+    ]
+   ]
+  },
+  {
+   "accuracy": 0.8097385031559964,
+   "balanced_accuracy": 0.826310524127679,
+   "worst_class_recall": 0.7446300715990454,
+   "confusion": [
+    [
+     368,
+     82,
+     4
+    ],
+    [
+     75,
+     312,
+     32
+    ],
+    [
+     3,
+     15,
+     218
+    ]
+   ]
+  }
+ ],
+ "mean": {
+  "accuracy": 0.8115419296663661,
+  "balanced_accuracy": 0.826960019188594,
+  "worst_class_recall": 0.7215592680986475,
+  "spread": {
+   "accuracy": 0.003895846527446885,
+   "balanced_accuracy": 0.00333114684693725,
+   "worst_class_recall": 0.016342592350178337
+  }
+ },
+ "_meta": {
+  "study": "real_upper_bound",
+  "dataset": "grade",
+  "quick": false,
+  "seconds": 1064.7
+ }
+}
